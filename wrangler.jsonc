@@ -1,0 +1,10 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "mkaly",
+  "compatibility_date": "2026-12-15",
+  "workers_dev": true,
+  "assets": {
+    "directory": "./dist/mkaly/browser",
+    "not_found_handling": "single-page-application"
+  }
+}
