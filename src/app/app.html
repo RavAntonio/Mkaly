@@ -39,7 +39,8 @@
           </a>
         </div>
       </div>
-      <div class="hero-stamp" aria-label="M’kaly, ouvert de 11 heures à 19 heures">
+      <div class="hero-stamp"
+        [attr.aria-label]="'M’kaly, ouvert ' + restaurant.openingDays.toLowerCase() + ', de ' + restaurant.hours">
         <span>M’KALY</span><strong>11 H<br>— 19 H</strong><span>ANALAMAHITSY</span>
       </div>
       <div class="hero-bottom">
@@ -119,7 +120,10 @@
         <p class="eyebrow"><span class="eyebrow-line"></span> M’kaly, à la carte</p>
         <h2 id="about-title">Une carte<br>qui donne<br><em>le choix.</em></h2>
         <p class="manifesto-body">Burgers, hot-dogs, tacos, sandwichs, assiettes crispy et boissons : découvrez les produits de M’kaly.</p>
-        <p class="manifesto-body">Retrouvez-nous à Analamahitsy Androhibe, de 11 h à 19 h.</p>
+        <p class="manifesto-body">
+          Retrouvez-nous à Analamahitsy Androhibe, {{ restaurant.openingDays.toLowerCase() }},
+          de {{ restaurant.hours }}.
+        </p>
         <a class="text-link" [href]="restaurant.mapsLink" target="_blank" rel="noopener noreferrer">
           Voir l’itinéraire <span aria-hidden="true">↗</span>
         </a>
@@ -154,7 +158,10 @@
       <div class="visit-content">
         <p class="eyebrow"><span class="eyebrow-line"></span> Analamahitsy Androhibe</p>
         <h2 id="visit-title">On se<br>retrouve<br><em>chez M’kaly.</em></h2>
-        <p>Ouvert de 11 h à 19 h. Pour commander, appelez-nous.</p>
+        <p>
+          Ouvert {{ restaurant.openingDays.toLowerCase() }}, de {{ restaurant.hours }}.
+          Pour commander, appelez-nous.
+        </p>
         <div class="visit-actions">
           <a class="button button-primary" [href]="restaurant.phoneLink">
             Commander <span aria-hidden="true">↗</span>
@@ -198,7 +205,9 @@
           </div>
         </div>
       </div>
-      <div class="visit-location">Analamahitsy Androhibe · 11 h – 19 h</div>
+      <div class="visit-location">
+        Analamahitsy Androhibe · {{ restaurant.openingDays.toLowerCase() }} · {{ restaurant.hours }}
+      </div>
     </section>
 
     <section class="details-section" id="details" aria-label="Informations pratiques M’kaly">
@@ -209,7 +218,8 @@
         </a>
       </div>
       <div class="detail-block">
-        <span class="detail-number">02 / HORAIRES</span><h3>Ouvert<br><em>de 11 h à 19 h.</em></h3>
+        <span class="detail-number">02 / HORAIRES</span>
+        <h3>Ouvert<br><em>{{ restaurant.openingDays.toLowerCase() }}.</em></h3>
         <p>{{ restaurant.hours }}</p>
       </div>
       <div class="detail-block">

@@ -161,8 +161,9 @@ export const GALLERY: GalleryImage[] = [
 const phoneNumber = '261361200141';
 
 export const RESTAURANT = {
-  address: 'Analamahitsy Androhibe',
-  hours: '11 h – 19 h',
+  address: '4GJR+XWM, Androhibe',
+  openingDays: 'Du lundi au samedi',
+  hours: '11 h à 19 h',
   phone: '036 12 001 41',
   phoneLink: `tel:+${phoneNumber}`,
   mapsLink: 'https://maps.app.goo.gl/JcwJArzpeM2Y1xN7A',

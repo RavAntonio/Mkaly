@@ -76,9 +76,12 @@ describe('App', () => {
     expect(compiled.querySelector('a[href="tel:+261361200141"]')?.textContent).toContain('Commander');
     expect(compiled.querySelectorAll('a[href*="wa.me"]').length).toBe(0);
     expect(compiled.querySelectorAll('.visit-social-link').length).toBe(3);
+    expect(compiled.querySelector('#contact')?.textContent).toContain(
+      'Ouvert du lundi au samedi, de 11 h à 19 h.'
+    );
     expect(
       compiled.querySelector('.detail-link[href="https://maps.app.goo.gl/JcwJArzpeM2Y1xN7A"]')?.textContent
-    ).toContain('Analamahitsy Androhibe');
+    ).toContain('4GJR+XWM, Androhibe');
   });
 
   it('opens the image lightbox from a gallery tile', () => {
